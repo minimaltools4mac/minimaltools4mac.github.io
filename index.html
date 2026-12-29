@@ -42,7 +42,7 @@ h2{font-size:28px;line-height:1.2}
 .ziel{margin-left:auto;color:var(--gelb);font-weight:600;white-space:nowrap;padding-left:12px}
 a.app:hover .ziel{text-decoration:underline}
 .zwei{display:grid;grid-template-columns:1fr 1fr;gap:48px 32px;margin-top:64px}
-.zwei .bild{aspect-ratio:16/9;object-fit:cover;object-position:50% 40%}
+.zwei .bild{aspect-ratio:16/9;object-fit:cover;object-position:50% 50%}
 .zwei .zeile{align-items:flex-start}
 .zwei .ziel{display:block;margin:6px 0 0;padding:0}
 footer{margin-top:80px;border-top:1px solid var(--linie);color:#8d99aa;font-size:15px;padding:26px 0 48px}
@@ -53,9 +53,9 @@ footer p{max-width:860px}
   h1{padding-top:40px}.unter{margin-bottom:30px}
   .zwei{grid-template-columns:1fr;margin-top:48px}
   .zeile{align-items:flex-start;gap:16px}.zeile .icon{width:56px;height:56px;border-radius:13px}
-  .app:not(a) .zeile{flex-wrap:wrap}
-  .app:not(a) .zeile>span:first-of-type{flex:1}
-  .app:not(a) .ziel{margin-left:72px;padding:0;width:100%}
+  .gross .zeile{flex-wrap:wrap}
+  .gross .zeile>span:first-of-type{flex:1}
+  .gross .ziel{margin-left:72px;padding:0;width:100%}
   h2{font-size:24px}
 }
 @media (max-width:460px){header .gh{display:none}}
@@ -70,21 +70,22 @@ footer p{max-width:860px}
 <h1><span lang="en">Small, free apps for the Mac.</span><span lang="de">Kleine, kostenlose Apps für den Mac.</span></h1>
 <p class="unter"><span lang="en">Each one solves exactly one problem. No account, no ads, and anyone can read the source code.</span><span lang="de">Jede löst genau ein Problem. Ohne Konto, ohne Werbung, und jeder kann den Programmtext nachlesen.</span></p>
 
-<div class="app">
-<img class="bild" lang="en" src="bilder/sesscue-en.jpg" width="1920" height="1080" alt="A monitor with four windows, one of them glowing, and an old iPad on a cable that shows three waiting sessions">
-<img class="bild" lang="de" src="bilder/sesscue-de.jpg" width="1920" height="1080" alt="Ein Monitor mit vier Fenstern, eins leuchtet, davor ein altes iPad am Kabel, das drei wartende Sitzungen zeigt">
-<div class="zeile"><img class="icon" src="bilder/icon-sesscue.png" alt=""><span><h2>SessCue</h2>
-<p lang="en">Shows which Claude or Codex session is waiting for you. Also on an old iPad, using only the cable.</p>
-<p lang="de">Zeigt, welche Claude- oder Codex-Sitzung auf Sie wartet. Auch auf einem alten iPad, nur über das Kabel.</p></span>
-<span class="ziel"><span lang="en">Coming soon</span><span lang="de">In Kürze</span></span></div>
-</div>
+<a class="app gross" href="https://displayquad.com">
+<img class="bild" lang="en" src="bilder/displayquad-en.jpg" width="1840" height="970" alt="One monitor with its four areas floating in front of it like four separate displays">
+<img class="bild" lang="de" src="bilder/displayquad-de.jpg" width="1840" height="970" alt="Ein Monitor, davor schweben seine vier Bereiche wie vier einzelne Bildschirme">
+<div class="zeile"><img class="icon" src="bilder/icon-displayquad.png" alt=""><span><h2>DisplayQuad</h2>
+<p lang="en">Turns one monitor into several. Each area behaves like a display of its own.</p>
+<p lang="de">Macht aus einem Monitor mehrere. Jeder Bereich verhält sich wie ein eigener Bildschirm.</p></span>
+<span class="ziel">displayquad.com</span></div></a>
 
 <div class="zwei">
-<a class="app" href="https://displayquad.com">
-<img class="bild" lang="en" src="bilder/displayquad-en.jpg" alt="One monitor with its four areas floating in front of it like four separate displays">
-<img class="bild" lang="de" src="bilder/displayquad-de.jpg" alt="Ein Monitor, davor schweben seine vier Bereiche wie vier einzelne Bildschirme">
-<div class="zeile"><img class="icon" src="bilder/icon-displayquad.png" alt=""><span><h2>DisplayQuad</h2>
-<p lang="en">Turns one monitor into several.</p><p lang="de">Macht aus einem Monitor mehrere.</p><span class="ziel">displayquad.com</span></span></div></a>
+<div class="app">
+<img class="bild" lang="en" src="bilder/sesscue-en.jpg" alt="A monitor with four windows, one of them glowing, and an old iPad on a cable that shows three waiting sessions">
+<img class="bild" lang="de" src="bilder/sesscue-de.jpg" alt="Ein Monitor mit vier Fenstern, eins leuchtet, davor ein altes iPad am Kabel, das drei wartende Sitzungen zeigt">
+<div class="zeile"><img class="icon" src="bilder/icon-sesscue.png" alt=""><span><h2>SessCue</h2>
+<p lang="en">Shows which Claude or Codex session is waiting for you. Also on an old iPad, using only the cable.</p>
+<p lang="de">Zeigt, welche Claude- oder Codex-Sitzung auf Sie wartet. Auch auf einem alten iPad, nur über das Kabel.</p>
+<span class="ziel"><span lang="en">Coming soon</span><span lang="de">In Kürze</span></span></span></div></div>
 <a class="app" href="https://chargelimit.com">
 <img class="bild" src="bilder/chargelimit.jpg" alt="">
 <div class="zeile"><img class="icon" src="bilder/icon-chargelimit.png" alt=""><span><h2>ChargeLimit</h2>
