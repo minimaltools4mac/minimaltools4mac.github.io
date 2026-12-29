@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minimal Tools – Small, free apps for the Mac</title>
+<meta name="description" content="Small, free apps for the Mac: DisplayQuad, ChargeLimit and soon SessCue. No account, no ads, open source.">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Minimal Tools – Small, free apps for the Mac">
+<meta property="og:description" content="DisplayQuad, ChargeLimit and soon SessCue. No account, no ads, open source.">
+<meta property="og:url" content="https://minimaltools4mac.com/">
+<meta property="og:image" content="https://minimaltools4mac.com/bilder/vorschau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="bilder/icon-displayquad.png">
+<style>
+:root{--grund:#0a0d13;--text:#e9edf3;--leise:#a7b2c2;--linie:#232b38;--gelb:#ffb020}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--grund);color:var(--text);font:18px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body.de [lang=en],body.en [lang=de]{display:none!important}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gelb);outline-offset:4px}
+img{display:block;max-width:100%}
+.breit{max-width:1300px;margin:0 auto;padding:0 40px}
+header{border-bottom:1px solid var(--linie)}
+header .breit{height:72px;display:flex;align-items:center;gap:28px;font-size:16px}
+header b{font-size:20px;margin-right:auto;white-space:nowrap}
+header a,.sprache button{color:var(--leise)}
+header a:hover,.sprache button:hover{color:var(--text)}
+.sprache{display:flex;gap:4px}
+.sprache button{font:inherit;background:none;border:0;border-bottom:2px solid transparent;padding:8px;cursor:pointer}
+.sprache button[aria-pressed=true]{color:var(--text);border-color:var(--gelb)}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.1;font-weight:700;letter-spacing:-.012em;padding-top:60px;text-wrap:balance}
+.unter{font-size:clamp(18px,2vw,22px);color:var(--leise);margin:14px 0 44px;max-width:760px}
+.app{display:block}
+.bild{width:100%;height:auto;border-radius:6px;background:#0d1a33}
+.zeile{display:flex;align-items:center;gap:20px;padding:20px 0 0}
+.zeile .icon{width:70px;height:70px;border-radius:16px;flex:none}
+h2{font-size:28px;line-height:1.2}
+.zeile p{color:var(--leise)}
+.ziel{margin-left:auto;color:var(--gelb);font-weight:600;white-space:nowrap;padding-left:12px}
+a.app:hover .ziel{text-decoration:underline}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:48px 32px;margin-top:64px}
+.zwei .bild{aspect-ratio:16/9;object-fit:cover;object-position:50% 40%}
+.zwei .zeile{align-items:flex-start}
+.zwei .ziel{display:block;margin:6px 0 0;padding:0}
+footer{margin-top:80px;border-top:1px solid var(--linie);color:#8d99aa;font-size:15px;padding:26px 0 48px}
+footer p{max-width:860px}
+@media (max-width:760px){
+  .breit{padding:0 20px}
+  header .breit{gap:16px;font-size:15px}
+  h1{padding-top:40px}.unter{margin-bottom:30px}
+  .zwei{grid-template-columns:1fr;margin-top:48px}
+  .zeile{align-items:flex-start;gap:16px}.zeile .icon{width:56px;height:56px;border-radius:13px}
+  .app:not(a) .zeile{flex-wrap:wrap}
+  .app:not(a) .zeile>span:first-of-type{flex:1}
+  .app:not(a) .ziel{margin-left:72px;padding:0;width:100%}
+  h2{font-size:24px}
+}
+@media (max-width:460px){header .gh{display:none}}
+</style>
+</head>
+<body class="en">
+<header><div class="breit"><b>Minimal Tools</b>
+<a class="gh" href="https://github.com/minimaltools4mac">GitHub</a>
+<a href="https://www.youtube.com/@MinimalToolsforMac" lang="en">YouTube</a><a href="https://www.youtube.com/@MinimalTools" lang="de">YouTube</a>
+<span class="sprache"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="de" aria-pressed="false">Deutsch</button></span></div></header>
+<main class="breit">
+<h1><span lang="en">Small, free apps for the Mac.</span><span lang="de">Kleine, kostenlose Apps für den Mac.</span></h1>
+<p class="unter"><span lang="en">Each one solves exactly one problem. No account, no ads, and anyone can read the source code.</span><span lang="de">Jede löst genau ein Problem. Ohne Konto, ohne Werbung, und jeder kann den Programmtext nachlesen.</span></p>
+
+<div class="app">
+<img class="bild" lang="en" src="bilder/sesscue-en.jpg" width="1920" height="1080" alt="A monitor with four windows, one of them glowing, and an old iPad on a cable that shows three waiting sessions">
+<img class="bild" lang="de" src="bilder/sesscue-de.jpg" width="1920" height="1080" alt="Ein Monitor mit vier Fenstern, eins leuchtet, davor ein altes iPad am Kabel, das drei wartende Sitzungen zeigt">
+<div class="zeile"><img class="icon" src="bilder/icon-sesscue.png" alt=""><span><h2>SessCue</h2>
+<p lang="en">Shows which Claude or Codex session is waiting for you. Also on an old iPad, using only the cable.</p>
+<p lang="de">Zeigt, welche Claude- oder Codex-Sitzung auf Sie wartet. Auch auf einem alten iPad, nur über das Kabel.</p></span>
+<span class="ziel"><span lang="en">Coming soon</span><span lang="de">In Kürze</span></span></div>
+</div>
+
+<div class="zwei">
+<a class="app" href="https://displayquad.com">
+<img class="bild" lang="en" src="bilder/displayquad-en.jpg" alt="One monitor with its four areas floating in front of it like four separate displays">
+<img class="bild" lang="de" src="bilder/displayquad-de.jpg" alt="Ein Monitor, davor schweben seine vier Bereiche wie vier einzelne Bildschirme">
+<div class="zeile"><img class="icon" src="bilder/icon-displayquad.png" alt=""><span><h2>DisplayQuad</h2>
+<p lang="en">Turns one monitor into several.</p><p lang="de">Macht aus einem Monitor mehrere.</p><span class="ziel">displayquad.com</span></span></div></a>
+<a class="app" href="https://chargelimit.com">
+<img class="bild" src="bilder/chargelimit.jpg" alt="">
+<div class="zeile"><img class="icon" src="bilder/icon-chargelimit.png" alt=""><span><h2>ChargeLimit</h2>
+<p lang="en">Charges your MacBook’s battery only as far as you want.</p><p lang="de">Lädt den Akku Ihres MacBook nur so weit auf, wie Sie es möchten.</p><span class="ziel">chargelimit.com</span></span></div></a>
+</div>
+</main>
+<footer><div class="breit">
+<p lang="en">Images are simulated. Claude belongs to Anthropic, Codex to OpenAI, and iPad, Mac and MacBook to Apple. Minimal Tools is independent and not affiliated with any of them.</p>
+<p lang="de">Bilder nachgestellt. Claude gehört Anthropic, Codex gehört OpenAI, iPad, Mac und MacBook gehören Apple. Minimal Tools ist unabhängig und mit keinem davon verbunden.</p>
+</div></footer>
+<script>
+document.querySelectorAll('.sprache button').forEach(function(b){b.addEventListener('click',function(){
+  var l=b.dataset.l;document.body.className=l;document.documentElement.lang=l;
+  document.title=l==='de'?'Minimal Tools – Kleine, kostenlose Apps für den Mac':'Minimal Tools – Small, free apps for the Mac';
+  document.querySelectorAll('.sprache button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});
+});});
+</script>
+</body>
+</html>
